@@ -1,0 +1,63 @@
+---
+title: Smooven Documentation
+description: The complete guide to Smooven, the AI-native notification platform for SMS, RCS, Push, Email, and In-App messaging.
+template: splash
+hero:
+  tagline: One API for every notification channel. Built for developers and autonomous AI agents.
+  actions:
+    - text: Get Started
+      link: /getting-started/overview/
+      icon: right-arrow
+      variant: primary
+    - text: API Reference
+      link: /api-reference/notify/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Start building with Smooven
+
+<CardGrid>
+  <Card title="Quickstart" icon="rocket">
+    Send your first notification in under 5 minutes using the Smooven API.
+    [Get started](/getting-started/quickstart/)
+  </Card>
+  <Card title="Authentication" icon="setting">
+    Learn about the Dual-Key security model and how to authenticate your requests.
+    [Set up auth](/getting-started/authentication/)
+  </Card>
+  <Card title="Channels" icon="list-format">
+    Explore all five supported channels: SMS, RCS, Push, Email, and In-App.
+    [Browse channels](/channels/sms/)
+  </Card>
+  <Card title="Agent Protocol" icon="puzzle">
+    Let your AI agents send intent-based notifications through a simple API.
+    [Learn more](/agent-protocol/overview/)
+  </Card>
+</CardGrid>
+
+## Choose your channel
+
+<CardGrid>
+  <Card title="SMS" icon="seti:todo">
+    Universal reach with 98% open rates. Best for OTPs, alerts, and transactional messages.
+    [Read more](/channels/sms/)
+  </Card>
+  <Card title="RCS" icon="star">
+    Rich media, verified branding, and action buttons in the native messaging app.
+    [Read more](/channels/rcs/)
+  </Card>
+  <Card title="Push Notifications" icon="approve-check-circle">
+    Free, instant delivery for mobile and web app users with rich content support.
+    [Read more](/channels/push-notifications/)
+  </Card>
+  <Card title="Email" icon="email">
+    High-performance SMTP relay with per-tenant DKIM and visual template builder.
+    [Read more](/channels/email/)
+  </Card>
+</CardGrid>
+
+## Secure by default
+
+Every notification sent through Smooven is protected by **quantum-safe encryption** using a hybrid key exchange that combines classical ECDH with CRYSTALS-Kyber (ML-KEM). No configuration required, no premium tier needed. [Learn about our security model](/security/quantum-safe/).
